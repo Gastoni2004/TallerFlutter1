@@ -28,7 +28,7 @@ class _MyApp extends State<MyApp> {
           title: const Text('Número aleatorio'),
           backgroundColor: Colors.lightGreen,
         ),
-        body: Center(
+        body: Cente r(
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
